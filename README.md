@@ -93,7 +93,7 @@ I diagnose a problem precisely before pointing AI at it — I never vibe-code. I
 
 ### Let's talk.
 
-<a href="https://www.linkedin.com/in/ahmed-youssef"><img src="https://img.shields.io/badge/LinkedIn-0A0A0F?style=for-the-badge&logo=linkedin&logoColor=3B82F6" /></a>
+<a href="https://www.linkedin.com/in/ahmed-youssef-43029a340/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0F?style=for-the-badge&logo=linkedin&logoColor=3B82F6" /></a>
 <a href="mailto:ahmedalmslm74@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0F?style=for-the-badge&logo=gmail&logoColor=8B5CF6" /></a>
 <a href="https://wa.me/201278954638" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-0A0A0F?style=for-the-badge&logo=whatsapp&logoColor=25D366" /></a>
 
